@@ -15,12 +15,14 @@ With this file, you can specify which extensions to search, any additional words
 .txt
 .py
 
-# additional words to block, you can omit this header entirely if you do not wish to add extra words
+# additional words to block, you can omit this header entirely 
+# if you do not wish to add extra words
 !words
 bad
 word
 
-# words to ignore despite being on some list. this list also removes words that may have been added under the !words header
+# words to ignore despite being on some list. this list also 
+# removes words that may have been added under the !words header
 !suppress
 australia
 america
